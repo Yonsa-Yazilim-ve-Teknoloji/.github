@@ -2,7 +2,7 @@
   <img src="https://www.yonsa.com.tr/tema/images/logo.png" alt="Yönsa Yazılım ve Teknoloji" width="96" />
 </p>
 
-<h2 align="center">Yönsa Yazılım ve Teknoloji A.Ş.</h2>
+<h2 align="center">Yönsa Yazılım ve Teknoloji Anonim Şirketi</h2>
 
 <p align="center">
   Sektörel SaaS · Özel Yazılım · Entegrasyon
